@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>VideoForge — Générateur vidéo IA</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <div class="badge">MVP gratuit</div>
+      <h1>VideoForge</h1>
+      <p>Transforme ton script en vidéo MP4 avec voix et visuels.</p>
+    </header>
+
+    <section class="card">
+      <label>Ton script</label>
+      <textarea id="script" placeholder="Écris ton script ici...">Présente un service digital simple pour aider les petites entreprises algériennes à créer des vidéos professionnelles rapidement.</textarea>
+
+      <div class="row">
+        <select id="language">
+          <option value="fr">Français</option>
+          <option value="en">Anglais</option>
+          <option value="ar">Arabe</option>
+        </select>
+
+        <select id="ratio">
+          <option value="9:16">TikTok / Reels 9:16</option>
+          <option value="16:9">YouTube 16:9</option>
+        </select>
+      </div>
+
+      <button id="generateBtn">Générer la vidéo</button>
+
+      <div id="status" class="status"></div>
+      <div id="result" class="result hidden">
+        <h2>Vidéo prête ✅</h2>
+        <a id="downloadLink" href="#" target="_blank">Télécharger la vidéo MP4</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
